@@ -1,0 +1,26 @@
+# WordPress/local secrets
+.env
+.env.*
+wp-config.php
+
+# Dependencies/build output
+node_modules/
+vendor/
+dist/
+build/
+
+# Backups and archives
+.wp-addon-sandbox/
+*.zip
+*.bak
+*.old
+* - Copy.*
+*Copy.*
+*withnewcontrolpanel*
+
+# Logs/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
